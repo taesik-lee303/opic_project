@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OPIc Live Prototype</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="topbar">
+        <div>
+          <h1>OPIc Live Prototype</h1>
+          <p>Gemini Live 기반 실시간 모의고사/막힘 코칭 검증용 웹 클라이언트</p>
+        </div>
+        <button id="newSession">New Session</button>
+      </section>
+
+      <section class="panel">
+        <div class="meta">
+          <span id="status">idle</span>
+          <span id="qmeta">-</span>
+        </div>
+        <h2 id="question">세션을 시작하세요.</h2>
+        <div class="controls">
+          <button id="connect" disabled>Connect Live</button>
+          <button id="mic" disabled>Start Mic</button>
+          <button id="rescue" disabled>Hint Now</button>
+          <button id="next" disabled>Next Question</button>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h3>Live Transcript</h3>
+          <div id="transcript" class="box"></div>
+        </article>
+        <article class="panel">
+          <h3>Coach / Events</h3>
+          <div id="events" class="box"></div>
+        </article>
+        <article class="panel">
+          <h3>Report</h3>
+          <div id="report" class="box"></div>
+        </article>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
