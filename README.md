@@ -15,11 +15,11 @@
 * **Database:** Google Cloud Firestore (유저 프로필, 세션 기록, 상점 재화 관리)
 
 ```mermaid
-graph TD
-    A[Android Client] <-->|WebSocket (PCM16 Audio & JSON)| B(FastAPI Backend)
+flowchart TD
+    A[Android Client] <-->|"WebSocket (PCM16 Audio & JSON)"| B(FastAPI Backend)
     B <--> C[(Firestore DB)]
-    B <-->|Gemini Live API| D[Gemini 2.5 Engine]
-    B <-->|Vertex AI Search| E[OPIc RAG Knowledge]
+    B <-->|"Gemini Live API"| D[Gemini 2.5 Engine]
+    B <-->|"Vertex AI Search"| E[OPIc RAG Knowledge]
 ```
 
 ---
