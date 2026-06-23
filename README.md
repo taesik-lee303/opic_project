@@ -3,6 +3,7 @@
 **OPIc Live**는 단순히 정해진 퀴즈를 푸는 앱을 넘어, 실시간 음성 대화와 맞춤형 상태 관리를 통해 유기적인 영어 회화 학습 사이클을 제공하는 **AI OPIc 코칭 플랫폼**입니다. 
 한국인 영어 학습자의 발화 패턴을 분석하고, 실시간 피드백 및 맞춤형 훈련(RAG 활용)을 통해 실제 OPIc 시험에서의 등급 상승을 돕습니다.
 
+https://github.com/taesik-lee303/opic_project/edit/main/
 ---
 
 ## 🏗️ 1. 아키텍처 개요 (Architecture Overview)
